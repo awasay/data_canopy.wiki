@@ -1,1 +1,1 @@
-![](http://daslab.seas.harvard.edu/queriosity/assets/img/queriosity_logo.png)
+![Queriosity](http://daslab.seas.harvard.edu/queriosity/assets/img/queriosity_logo.png)
