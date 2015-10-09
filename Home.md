@@ -4,6 +4,7 @@ Welcome to the data_canopy wiki!
 ### Making the source
 
 `cd src`
+
 `Make`
 
 Based on the version of the data canopy, this will create multiple files in the bin directory. 
@@ -12,4 +13,4 @@ Based on the version of the data canopy, this will create multiple files in the 
 
 Run as follows:
 
-'./bin/dc_<type>/ **-c** number of columns **-r** number of rows **-s** size of the chunks **-t** number of threads **-f** optional filename to load data from'
+'**./bin/dc_<type>** **-c** number of columns **-r** number of rows **-s** size of the chunks **-t** number of threads **-f** optional filename to load data from'
