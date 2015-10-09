@@ -1,5 +1,5 @@
 Welcome to the data_canopy wiki!
-## Running the source
+## Running Data Canopy
 
 ### Making the source
 
@@ -9,7 +9,7 @@ Welcome to the data_canopy wiki!
 
 Based on the version of the data canopy, this will create multiple files in the bin directory. 
 
-### Running the Files
+### Running binary files
 
 Run as follows:
 
