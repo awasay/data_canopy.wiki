@@ -3,4 +3,3 @@ Welcome to the data_canopy wiki!
 
 ## Making the source
 
-`Make`
